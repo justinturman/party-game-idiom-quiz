@@ -1,0 +1,10 @@
+{
+  "id": "idiom-quiz",
+  "name": "Idiom Quiz",
+  "category": "Word Games",
+  "description": "Can you tell what the idiom really means? Race the clock through English idioms and proverbs.",
+  "summary": "An English idiom or proverb appears on the TV with four possible meanings. Everyone picks one on their phone within 20 seconds. Basic idioms score 1 point, intermediate 2 and advanced 3. After each question the right answer is shown with a plain-word explanation or a bit of history. Anyone can tick which levels to play, and the change applies from the next question. No idiom is asked twice in the same game, and anyone can join or leave at any time.",
+  "thumbnail": "thumbnail.jpg",
+  "color": "#6a1b9a",
+  "openJoin": true
+}

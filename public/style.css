@@ -1,0 +1,80 @@
+:root { --bg: #1e1e2f; --card: #2a2a40; --card2: #33334d; --gold: #ffd54f; --blue: #8ab4ff;
+        --good: #81c784; --bad: #ef5350; --A: #ef5350; --B: #42a5f5; --C: #66bb6a; --D: #ffa726; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0.7rem; font-family: sans-serif; text-align: center; background: var(--bg); color: #fff; }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin: 0.4rem 0; }
+button { font-size: 1.1rem; padding: 0.6rem 1.2rem; border: none; border-radius: 10px; background: var(--blue);
+         color: #111; font-weight: bold; cursor: pointer; font-family: inherit; }
+button:disabled { opacity: 0.4; cursor: default; }
+button.secondary { background: #c9c9dc; }
+button.big { font-size: 1.4rem; padding: 0.8rem 1.8rem; background: var(--gold); }
+small { opacity: 0.75; }
+.good { color: var(--good); font-weight: bold; }
+.bad { color: var(--bad); font-weight: bold; }
+.gold { color: var(--gold); }
+.dim { opacity: 0.7; }
+
+/* header */
+.hdr { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; max-width: 1100px;
+       margin: 0 auto 0.5rem; font-size: clamp(0.95rem, 1.6vw, 1.6rem); }
+.badge { border-radius: 999px; padding: 0.15rem 0.9rem; font-weight: bold; color: #111; }
+.badge.basic { background: #81c784; }
+.badge.intermediate { background: #ffd54f; }
+.badge.advanced { background: #ef9a9a; }
+.clk { font-weight: bold; min-width: 3.4em; text-align: right; color: var(--gold); font-size: 1.2em; }
+.clk.low { color: var(--bad); }
+
+/* the idiom */
+.idiom { font-size: clamp(1.8rem, 5.5vw, 4.5rem); font-weight: bold; margin: 0.6rem auto 1rem; max-width: 1100px;
+         line-height: 1.15; color: var(--gold); min-height: 1.2em; }
+
+/* answers */
+.opts { display: flex; flex-direction: column; gap: 10px; max-width: 760px; margin: 0.4rem auto; }
+.tvopts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 1100px; }
+.opt { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.2rem 0.7rem; align-items: center; text-align: left;
+       background: var(--card); color: #fff; border-radius: 12px; padding: 0.7rem 0.8rem; border: 3px solid transparent;
+       font-size: 1.1rem; width: 100%; font-weight: normal; }
+.tvopts .opt { font-size: clamp(1.1rem, 2.1vw, 2rem); padding: 0.9rem 1rem; }
+.opt b.badge2 { width: 2.2rem; height: 2.2rem; border-radius: 50%; display: inline-flex; color: #111; font-size: 1.1rem;
+                align-items: center; justify-content: center; font-weight: bold; }
+.opt .who { grid-column: 2; font-size: 0.7em; opacity: 0.8; min-height: 1em; }
+.opt.sel { border-color: var(--gold); background: #3d3d5c; }
+.opt.right { border-color: var(--good); background: #1f5a32; }
+.opt.wrong { border-color: var(--bad); }
+.opt.faded { opacity: 0.45; }
+button.opt:disabled { opacity: 1; }
+button.opt:disabled:not(.sel):not(.right) { opacity: 0.55; }
+
+/* results */
+.explain { background: var(--card); border-radius: 14px; padding: 0.8rem 1.1rem; margin: 0.8rem auto; max-width: 1100px;
+           text-align: left; border-left: 6px solid var(--gold); font-size: clamp(1rem, 1.9vw, 1.7rem); line-height: 1.4; }
+.explain p { margin: 0.4rem 0; }
+.verdict { font-size: 1.5rem; font-weight: bold; margin: 0.6rem 0; }
+.banner { background: #4a3a00; border: 3px solid var(--gold); border-radius: 12px; padding: 0.6rem 1rem; margin: 0.6rem auto;
+          max-width: 900px; font-size: 1.2rem; font-weight: bold; }
+.row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 0.6rem 0; }
+
+/* scores */
+.chips { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 0.7rem 0; }
+.chip { background: var(--card); border-radius: 12px; padding: 0.4rem 0.8rem; border: 3px solid transparent; }
+.chip.me { border-color: var(--blue); }
+.chip.done { background: #1f5a32; }
+.chip .gain { color: var(--gold); font-weight: bold; }
+
+/* levels */
+.levels { background: var(--card); border-radius: 12px; padding: 0.6rem 0.9rem; max-width: 760px; margin: 0.8rem auto; text-align: left; }
+.levels h3 { text-align: center; font-size: 1rem; opacity: 0.85; }
+.levels label { display: flex; align-items: center; gap: 0.6rem; padding: 0.35rem 0; font-size: 1.1rem; cursor: pointer; }
+.levels input { width: 1.4rem; height: 1.4rem; accent-color: var(--gold); }
+.levels .sub { opacity: 0.7; font-size: 0.8em; margin-left: auto; }
+.levels .note { text-align: center; font-size: 0.85rem; opacity: 0.75; margin-top: 0.3rem; }
+.tvlevels { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; align-items: center; margin: 0.6rem 0; font-size: clamp(0.9rem, 1.4vw, 1.3rem); }
+.lvlchip { border-radius: 999px; padding: 0.2rem 0.8rem; background: var(--card2); opacity: 0.5; }
+.lvlchip.on { opacity: 1; background: #3d3d5c; border: 2px solid var(--gold); }
+
+.win h1 { font-size: clamp(2rem, 6vw, 4rem); color: var(--gold); }
+.toast { position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); z-index: 20; background: rgba(183, 28, 28, 0.95);
+         color: #fff; font-weight: bold; padding: 0.7rem 1.1rem; border-radius: 12px; max-width: min(90vw, 420px); }
+
+@media (max-width: 800px) { .tvopts { grid-template-columns: 1fr; } }
